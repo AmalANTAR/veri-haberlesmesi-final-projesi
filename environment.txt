@@ -1,0 +1,56 @@
+Run start: 2026-12-05T23:27:04.6753897+03:00
+Interface: Wi-Fi   Target: 192.168.1.1
+
+Caption                                   Version   
+-------                                   -------   
+Microsoft Windows 11 Home Single Language 10.0.26200
+
+
+
+
+
+Name                 : Wi-Fi
+InterfaceDescription : Qualcomm Atheros AR9485WB-EG Wireless Network Adapter
+MacAddress           : 80-A5-89-00-00-01
+LinkSpeed            : 150 Mbps
+
+
+
+
+
+
+InterfaceAlias       : Wi-Fi
+InterfaceIndex       : 18
+InterfaceDescription : Qualcomm Atheros AR9485WB-EG Wireless Network Adapter
+NetProfile.Name      : (gizlendi)
+IPv6Address          : 2001:db8:0:1::15
+IPv4Address          : 192.168.1.246
+IPv6DefaultGateway   : fe80::5e64:8eff:fe00:2
+IPv4DefaultGateway   : 192.168.1.1
+DNSServer            : 2001:db8:0:3::3
+                       2001:db8:0:3::10
+                       2001:db8:0:3::3
+                       2001:db8:0:3::10
+                       192.168.1.1
+
+
+
+
+TShark (Wireshark) 4.6.10 (v4.6.10-0-geac916f07299).
+
+
+Name                 : Ethernet
+InterfaceDescription : Realtek PCIe GBE Family Controller
+MacAddress           : 38-D5-47-00-00-08
+LinkSpeed            : 1 Gbps
+
+
+
+
+
+IPAddress       PrefixOrigin
+---------       ------------
+169.254.173.184    WellKnown
+
+
+
