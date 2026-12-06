@@ -12,8 +12,8 @@ FIG.mkdir(exist_ok=True)
 TXT, TXT2, C1, C2, C3 = "#191919", "#666666", "#257de0", "#f47230", "#00b894"
 
 fig, ax = plt.subplots(figsize=(3.5, 2.3), dpi=int(os.environ.get("FIG_DPI", 220)))
-ax.set_xlim(0, 13)
-ax.set_ylim(0, 6.4)
+ax.set_xlim(-0.2, 13.2)
+ax.set_ylim(-0.2, 6.4)
 ax.axis("off")
 
 
@@ -32,7 +32,7 @@ ax.annotate("", xy=(8.5, 3.75), xytext=(4.5, 3.75), arrowprops=dict(arrowstyle="
 ax.text(6.55, 3.95, "Wi-Fi 802.11n\n(Deney 1–3)", ha="center", va="bottom", fontsize=5.4, color=TXT)
 # Wired link
 ax.annotate("", xy=(8.5, 2.75), xytext=(4.5, 2.75), arrowprops=dict(arrowstyle="<->", color=TXT2, lw=1.4, ls="--"))
-ax.text(6.55, 2.55, "Kablo → LAN1, 1 Gbps\n(Deney 4, yalnızca gözlem)", ha="center", va="top", fontsize=5.4, color=TXT)
+ax.text(6.55, 2.55, "Kablo → LAN1, 1 Gbps\n(Deney 4,\nyalnızca gözlem)", ha="center", va="top", fontsize=5.4, color=TXT)
 ax.annotate("", xy=(10.8, 1.5), xytext=(10.8, 2.2), arrowprops=dict(arrowstyle="<->", color=C3, lw=1.2))
 ax.text(6.5, 5.6, "Ölçüm noktası: dizüstünde Npcap/tshark", ha="center", fontsize=6, color=TXT2)
 fig.savefig(FIG / "fig0_topology.png", bbox_inches="tight")
