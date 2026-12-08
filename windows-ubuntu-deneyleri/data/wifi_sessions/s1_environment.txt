@@ -1,0 +1,65 @@
+session: 1
+start: 2026-12-07T22:13:38.5656188+03:00
+os: Microsoft Windows 11 Home Single Language 10.0.26200
+elevated: True
+adapter: Qualcomm Atheros AR9485WB-EG Wireless Network Adapter
+driver: 10.0.0.344 (2016-07-19)
+link_speed: 72.2 Mbps
+target: 192.168.1.1
+pairs: 350
+stale_seconds: 0
+random_seed: 1007
+power_scheme: Dengeli
+capture: dumpcap -s 54, no capture filter
+dumpcap: Dumpcap (Wireshark) 4.6.10 (v4.6.10-0-geac916f07299).
+wireless power saving (powercfg):
+Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Dengeli)
+  GUID Alias: SCHEME_BALANCED
+  Subgroup GUID: 19cbb8fa-5279-450e-9fac-8a3d5fedd0c1  (Kablosuz Bağdaştırıcı Ayarları)
+    Power Setting GUID: 12bbebe6-58d6-4636-95bb-3217ef867c1a  (Güç Tasarrufu Modu)
+      Possible Setting Index: 000
+      Possible Setting Friendly Name: En Yüksek Performans
+      Possible Setting Index: 001
+      Possible Setting Friendly Name: Düşük Güç Tasarrufu
+      Possible Setting Index: 002
+      Possible Setting Friendly Name: Orta Düzeyde Güç Tasarrufu
+      Possible Setting Index: 003
+      Possible Setting Friendly Name: En Fazla Güç Tasarrufu
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000002
+IPv4 interface parameters:
+Interface Wi-Fi Parameters
+----------------------------------------------
+IfLuid                             : wireless_32768
+IfIndex                            : 18
+State                              : connected
+Metric                             : 55
+Link MTU                           : 1500 bytes
+Reachable Time                     : 41000 ms
+Base Reachable Time                : 30000 ms
+Retransmission Interval            : 1000 ms
+DAD Transmits                      : 3
+Site Prefix Length                 : 64
+Site Id                            : 1
+Forwarding                         : disabled
+Advertising                        : disabled
+Neighbor Discovery                 : enabled
+Neighbor Unreachability Detection  : enabled
+Router Discovery                   : dhcp
+Managed Address Configuration      : enabled
+Other Stateful Configuration       : enabled
+Weak Host Sends                    : disabled
+Weak Host Receives                 : disabled
+Use Automatic Metric               : enabled
+Ignore Default Routes              : disabled
+Advertised Router Lifetime         : 1800 seconds
+Advertise Default Route            : disabled
+Current Hop Limit                  : 0
+Force ARPND Wake up patterns       : disabled
+Directed MAC Wake up patterns      : disabled
+ECN capability                     : application
+RA Based DNS Config (RFC 6106)     : disabled
+DHCP/Static IP coexistence         : disabled
+end: 2026-12-07T22:25:24.3119164+03:00
+bytes_received_during_session: 2476127
+bytes_sent_during_session: 6444250

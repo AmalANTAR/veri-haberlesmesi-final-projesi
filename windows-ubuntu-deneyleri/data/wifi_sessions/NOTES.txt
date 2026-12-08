@@ -1,0 +1,4 @@
+2026-12-07  Session 1 (22:13-22:22): a ping scan of 192.168.1.0/24 was still running on the same computer until about
+            pair 170, started by mistake before the session. The median delta of pairs 1-170 and 171-350 differs slightly
+            (3.00 vs 2.65 ms, bootstrap 95 % CI of the difference 0.02-0.84 ms). Session 1 is therefore kept but not used as
+            main data; session 4 (22:24) replaces it. Decided before sessions 2, 3 and 4 were analysed.

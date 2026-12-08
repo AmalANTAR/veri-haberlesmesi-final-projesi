@@ -1,0 +1,465 @@
+{
+  "exp1": {
+    "failed_cold_trials": [
+      {
+        "trial": 69,
+        "app_ms": 696.6868,
+        "arp_seen": true,
+        "arp_ms": 2.402067184448242,
+        "icmp_sent": false
+      },
+      {
+        "trial": 72,
+        "app_ms": 848.8783,
+        "arp_seen": true,
+        "arp_ms": 2.595663070678711,
+        "icmp_sent": false
+      },
+      {
+        "trial": 88,
+        "app_ms": 554.7424,
+        "arp_seen": true,
+        "arp_ms": 5.888700485229492,
+        "icmp_sent": false
+      },
+      {
+        "trial": 91,
+        "app_ms": 834.0937,
+        "arp_seen": true,
+        "arp_ms": 2.633810043334961,
+        "icmp_sent": false
+      }
+    ],
+    "trials_cold": 100,
+    "trials_warm": 100,
+    "cold_with_arp": 96,
+    "warm_with_arp": 0,
+    "cold_lost": 4,
+    "warm_lost": 0,
+    "arp_req_broadcast_share": 1.0,
+    "arp_ms": {
+      "n": 96,
+      "mean": 3.2336736718813577,
+      "std": 1.9786562350534844,
+      "median": 2.400994300842285,
+      "p5": 2.283751964569092,
+      "p95": 6.188333034515381,
+      "min": 2.2203922271728516,
+      "max": 16.50404930114746
+    },
+    "host_gap_ms": {
+      "n": 96,
+      "mean": 0.017873942852020264,
+      "std": 0.007519626668150837,
+      "median": 0.018596649169921875,
+      "p5": 0.01049041748046875,
+      "p95": 0.03319978713989258,
+      "min": 0.0095367431640625,
+      "max": 0.04458427429199219
+    },
+    "cold_icmp_rtt_ms": {
+      "n": 96,
+      "mean": 2.3211687803268433,
+      "std": 2.1919201629475236,
+      "median": 1.3375282287597656,
+      "p5": 1.2012124061584473,
+      "p95": 6.922900676727295,
+      "min": 0.843048095703125,
+      "max": 13.863325119018555
+    },
+    "warm_icmp_rtt_ms": {
+      "n": 100,
+      "mean": 3.719604015350342,
+      "std": 10.258112008006632,
+      "median": 1.4650821685791016,
+      "p5": 1.2549877166748047,
+      "p95": 8.690464496612543,
+      "min": 1.1341571807861328,
+      "max": 101.2721061706543
+    },
+    "cold_first_packet_ms": {
+      "n": 96,
+      "mean": 5.572716395060222,
+      "std": 3.23741524986125,
+      "median": 3.8034915924072266,
+      "p5": 3.5479068756103516,
+      "p95": 13.66657018661499,
+      "min": 3.450155258178711,
+      "max": 18.821239471435547
+    },
+    "warm_first_packet_ms": {
+      "n": 100,
+      "mean": 3.719604015350342,
+      "std": 10.258112008006632,
+      "median": 1.4650821685791016,
+      "p5": 1.2549877166748047,
+      "p95": 8.690464496612543,
+      "min": 1.1341571807861328,
+      "max": 101.2721061706543
+    },
+    "cold_app_ms": {
+      "n": 96,
+      "mean": 6.012316666666666,
+      "std": 3.2608473733280356,
+      "median": 4.2805,
+      "p5": 3.9227999999999996,
+      "p95": 14.1632,
+      "min": 3.5399,
+      "max": 19.4541
+    },
+    "warm_app_ms": {
+      "n": 100,
+      "mean": 4.457226,
+      "std": 10.250091549851021,
+      "median": 2.3684,
+      "p5": 1.682545,
+      "p95": 9.636949999999995,
+      "min": 1.5742,
+      "max": 102.0139
+    },
+    "first_packet_diff_median_ms": 2.338409423828125,
+    "first_packet_diff_ci95": [
+      2.2381454706192017,
+      2.704748511314392
+    ],
+    "first_packet_ratio_median": 2.596094385679414,
+    "mannwhitney_first_packet": {
+      "U": 8027.0,
+      "z": 8.128695567209137,
+      "p": 4.339345931180481e-16
+    },
+    "app_diff_median_ms": 1.9121000000000001,
+    "app_diff_ci95": [
+      1.80754625,
+      2.3421074999999996
+    ],
+    "mannwhitney_app": {
+      "U": 7978.0,
+      "z": 8.005266350353466,
+      "p": 1.1920836913836557e-15
+    },
+    "arp_share_of_first_packet_median": 0.6443335672535468
+  },
+  "exp2": {
+    "by_size": [
+      {
+        "payload": 16,
+        "n": 30,
+        "req_frame_len": 58,
+        "rep_frame_len": 58,
+        "rtt_median": 1.4482,
+        "rtt_q1": 1.3403,
+        "rtt_q3": 2.5649,
+        "rtt_mean": 10.9743,
+        "rtt_std": 27.4283,
+        "lost": 0,
+        "eth_frame_bytes_with_fcs": 64,
+        "on_wire_bytes": 84,
+        "theoretical_efficiency": 0.1905
+      },
+      {
+        "payload": 64,
+        "n": 30,
+        "req_frame_len": 106,
+        "rep_frame_len": 106,
+        "rtt_median": 1.4451,
+        "rtt_q1": 1.3415,
+        "rtt_q3": 1.5257,
+        "rtt_mean": 9.3668,
+        "rtt_std": 23.8722,
+        "lost": 0,
+        "eth_frame_bytes_with_fcs": 110,
+        "on_wire_bytes": 130,
+        "theoretical_efficiency": 0.4923
+      },
+      {
+        "payload": 128,
+        "n": 30,
+        "req_frame_len": 170,
+        "rep_frame_len": 170,
+        "rtt_median": 1.4733,
+        "rtt_q1": 1.4105,
+        "rtt_q3": 1.7676,
+        "rtt_mean": 10.2142,
+        "rtt_std": 25.838,
+        "lost": 0,
+        "eth_frame_bytes_with_fcs": 174,
+        "on_wire_bytes": 194,
+        "theoretical_efficiency": 0.6598
+      },
+      {
+        "payload": 256,
+        "n": 30,
+        "req_frame_len": 298,
+        "rep_frame_len": 298,
+        "rtt_median": 1.5889,
+        "rtt_q1": 1.4297,
+        "rtt_q3": 2.7753,
+        "rtt_mean": 11.4862,
+        "rtt_std": 27.1317,
+        "lost": 0,
+        "eth_frame_bytes_with_fcs": 302,
+        "on_wire_bytes": 322,
+        "theoretical_efficiency": 0.795
+      },
+      {
+        "payload": 512,
+        "n": 30,
+        "req_frame_len": 554,
+        "rep_frame_len": 554,
+        "rtt_median": 1.5633,
+        "rtt_q1": 1.4215,
+        "rtt_q3": 2.3006,
+        "rtt_mean": 7.4689,
+        "rtt_std": 19.7185,
+        "lost": 0,
+        "eth_frame_bytes_with_fcs": 558,
+        "on_wire_bytes": 578,
+        "theoretical_efficiency": 0.8858
+      },
+      {
+        "payload": 768,
+        "n": 30,
+        "req_frame_len": 810,
+        "rep_frame_len": 810,
+        "rtt_median": 1.6952,
+        "rtt_q1": 1.4171,
+        "rtt_q3": 3.8298,
+        "rtt_mean": 13.4927,
+        "rtt_std": 30.3035,
+        "lost": 0,
+        "eth_frame_bytes_with_fcs": 814,
+        "on_wire_bytes": 834,
+        "theoretical_efficiency": 0.9209
+      },
+      {
+        "payload": 1024,
+        "n": 30,
+        "req_frame_len": 1066,
+        "rep_frame_len": 1066,
+        "rtt_median": 1.6512,
+        "rtt_q1": 1.5406,
+        "rtt_q3": 3.2444,
+        "rtt_mean": 5.4792,
+        "rtt_std": 15.291,
+        "lost": 0,
+        "eth_frame_bytes_with_fcs": 1070,
+        "on_wire_bytes": 1090,
+        "theoretical_efficiency": 0.9394
+      },
+      {
+        "payload": 1280,
+        "n": 30,
+        "req_frame_len": 1322,
+        "rep_frame_len": 1322,
+        "rtt_median": 1.9569,
+        "rtt_q1": 1.6299,
+        "rtt_q3": 3.0244,
+        "rtt_mean": 14.2871,
+        "rtt_std": 31.9195,
+        "lost": 0,
+        "eth_frame_bytes_with_fcs": 1326,
+        "on_wire_bytes": 1346,
+        "theoretical_efficiency": 0.951
+      },
+      {
+        "payload": 1472,
+        "n": 30,
+        "req_frame_len": 1514,
+        "rep_frame_len": 1514,
+        "rtt_median": 1.7189,
+        "rtt_q1": 1.6174,
+        "rtt_q3": 4.7359,
+        "rtt_mean": 12.2047,
+        "rtt_std": 28.0201,
+        "lost": 0,
+        "eth_frame_bytes_with_fcs": 1518,
+        "on_wire_bytes": 1538,
+        "theoretical_efficiency": 0.9571
+      }
+    ],
+    "fit_intercept_ms": 1.446609921559656,
+    "fit_slope_us_per_byte": 0.2579554809746166,
+    "fit_r2": 0.7427291401836847,
+    "effective_rate_mbps": 62.02620676850218,
+    "total_pings": 270,
+    "lost": 0
+  },
+  "exp3_wifi_passive": {
+    "frames": 11613,
+    "bytes": 2220956,
+    "frame_type": {
+      "Ethernet II": 11613
+    },
+    "ethertype": {
+      "IPv4": 9765,
+      "IPv6": 1832,
+      "ARP": 16
+    },
+    "dst_class": {
+      "Unicast": 11059,
+      "Multicast": 552,
+      "Broadcast": 2
+    },
+    "size_bins": {
+      "≤64": 3831,
+      "65–127": 6088,
+      "128–255": 435,
+      "256–511": 368,
+      "512–1023": 132,
+      "1024–1518": 759,
+      ">1518": 0
+    },
+    "len_stats": {
+      "n": 11613,
+      "mean": 191.2473951605959,
+      "std": 339.81148831610125,
+      "median": 103.0,
+      "p5": 54.0,
+      "p95": 1292.0,
+      "min": 42.0,
+      "max": 1510.0
+    },
+    "padded_frames": 7,
+    "short_frames_lt60": 3777,
+    "unique_src_macs": 7,
+    "locally_administered_src_macs": 3,
+    "src_vendors": {
+      "(bilinmiyor/yerel)": 3,
+      "AzureWave Technology Inc.": 2,
+      "Zyxel Communications Corporation": 1,
+      "Intel Corporate": 1
+    },
+    "llc_dsap": {},
+    "direction": {
+      "gelen": 6577,
+      "giden": 5036
+    },
+    "incoming_unicast_to_me": 6105,
+    "arp_requests": 9,
+    "arp_replies": 7,
+    "dhcp_msg_types": {},
+    "protocols_top": {
+      "TCP": 5083,
+      "TLSv1.2": 4770,
+      "UDP": 370,
+      "TLSv1.3": 354,
+      "SSDP": 293,
+      "QUIC": 214,
+      "DNS": 171,
+      "MDNS": 119,
+      "IGMPv3": 93,
+      "ICMPv6": 49,
+      "SSL": 43,
+      "HTTP": 24
+    },
+    "vlan_tagged": 5716,
+    "vlan_tagged_incoming": 5716,
+    "vlan_tagged_outgoing": 0,
+    "vlan_ids": {
+      "0": 5716
+    },
+    "vlan_priorities": {
+      "0": 5716
+    },
+    "short_frames_lt60_outgoing": 3505,
+    "llc_sources": 0,
+    "llc_protocols": {}
+  },
+  "exp4_ethernet_passive": {
+    "frames": 980,
+    "bytes": 188364,
+    "frame_type": {
+      "Ethernet II": 941,
+      "IEEE 802.3 (LLC)": 39
+    },
+    "ethertype": {
+      "IPv4": 572,
+      "IPv6": 367,
+      "uzunluk alanı (802.3)": 39,
+      "ARP": 2
+    },
+    "dst_class": {
+      "Multicast": 898,
+      "Broadcast": 49,
+      "Unicast": 33
+    },
+    "size_bins": {
+      "≤64": 154,
+      "65–127": 356,
+      "128–255": 213,
+      "256–511": 240,
+      "512–1023": 14,
+      "1024–1518": 3,
+      ">1518": 0
+    },
+    "len_stats": {
+      "n": 980,
+      "mean": 192.20816326530613,
+      "std": 158.74476830897046,
+      "median": 123.0,
+      "p5": 60.0,
+      "p95": 442.0,
+      "min": 54.0,
+      "max": 1292.0
+    },
+    "padded_frames": 137,
+    "short_frames_lt60": 17,
+    "unique_src_macs": 10,
+    "locally_administered_src_macs": 5,
+    "src_vendors": {
+      "(bilinmiyor/yerel)": 5,
+      "AzureWave Technology Inc.": 2,
+      "ASUSTek COMPUTER INC.": 1,
+      "Intel Corporate": 1,
+      "Zyxel Communications Corporation": 1
+    },
+    "llc_dsap": {
+      "0x00": 39
+    },
+    "direction": {
+      "gelen": 616,
+      "giden": 364
+    },
+    "incoming_unicast_to_me": 0,
+    "arp_requests": 2,
+    "arp_replies": 0,
+    "dhcp_msg_types": {
+      "1": 8
+    },
+    "protocols_top": {
+      "SSDP": 367,
+      "ICMPv6": 276,
+      "MDNS": 128,
+      "IGMPv3": 113,
+      "XID": 39,
+      "DNS": 21,
+      "UDP/XML": 14,
+      "UDP": 9,
+      "DHCP": 8,
+      "TCP": 3,
+      "ARP": 2
+    },
+    "vlan_tagged": 0,
+    "vlan_tagged_incoming": 0,
+    "vlan_tagged_outgoing": 0,
+    "vlan_ids": {},
+    "vlan_priorities": {},
+    "short_frames_lt60_outgoing": 17,
+    "llc_sources": 8,
+    "llc_protocols": {
+      "XID": 39
+    },
+    "sent_by_me_protocols": {
+      "ICMPv6": 253,
+      "SSDP": 53,
+      "DNS": 21,
+      "IGMPv3": 17,
+      "UDP": 9,
+      "DHCP": 8,
+      "TCP": 3
+    },
+    "dhcp_discover_sent": 8,
+    "dhcp_offer_received": 0
+  }
+}

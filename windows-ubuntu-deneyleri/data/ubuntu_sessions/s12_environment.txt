@@ -1,0 +1,24 @@
+session: 12
+start: 2026-12-08T14:25:08.2655635Z
+os: Ubuntu 24.04.5 LTS
+kernel: 7.0.0-31-generic
+interface: wlp2s0
+host_mac: 80:a5:89:00:00:01
+driver: ath9k
+target: 192.168.1.1
+pairs: 350
+tcpdump: tcpdump version 4.99.4
+libpcap version 1.10.4 (with TPACKET_V3)
+OpenSSL 3.0.13 30 Jan 2024
+python: 3.12.3
+power_save_at_start: off
+--- link (power saving switched off, as in the Windows sessions)
+wlp2s0 IEEE 802.11 | Mode:Managed Frequency:2.442 GHz | Bit Rate=72.2 Mb/s Tx-Power=15 dBm | Retry short limit:7 RTS thr:off Fragment thr:off | Encryption key:off | Power Management:off | Link Quality=69/70 Signal level=-41 dBm | Rx invalid nwid:0 Rx invalid crypt:0 Rx invalid frag:0 | Tx excessive retries:0 Invalid misc:0 Missed beacon:0
+*       7     270 Mbit/s  80     
+--- neighbour parameters
+unres_qlen: 101
+unres_qlen_bytes: 212992
+base_reachable_time_ms: 30000
+gc_stale_time: 60
+delay_first_probe_time: 5
+retrans_time_ms: 1000

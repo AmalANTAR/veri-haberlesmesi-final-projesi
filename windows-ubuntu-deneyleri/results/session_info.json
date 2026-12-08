@@ -1,0 +1,170 @@
+{
+ "S1": {
+  "label": "W0",
+  "start_utc": "2026-12-07T19:13:43.3290804Z",
+  "minutes": 8.65,
+  "frames": 16272,
+  "experiment_frames": 3488,
+  "background_frames": 12784,
+  "background_fps": 24.62,
+  "background_sent_unicast": 6206,
+  "sent_by_host": 8514,
+  "delete_to_ping_ms_median": 0.194,
+  "delete_to_ping_ms_max": 0.369,
+  "signal": [
+   78,
+   84.0,
+   84
+  ],
+  "signal_unit": "%",
+  "tx_rate": [
+   72.2,
+   72.2
+  ],
+  "channel": "channel 10"
+ },
+ "S4": {
+  "label": "W1",
+  "start_utc": "2026-12-07T19:24:19.7881621Z",
+  "minutes": 8.64,
+  "frames": 15105,
+  "experiment_frames": 3494,
+  "background_frames": 11611,
+  "background_fps": 22.4,
+  "background_sent_unicast": 5921,
+  "sent_by_host": 7711,
+  "delete_to_ping_ms_median": 0.195,
+  "delete_to_ping_ms_max": 1.061,
+  "signal": [
+   70,
+   86.0,
+   92
+  ],
+  "signal_unit": "%",
+  "tx_rate": [
+   72.2,
+   72.2
+  ],
+  "channel": "channel 10"
+ },
+ "S2": {
+  "label": "W2",
+  "start_utc": "2026-12-07T20:05:33.8688158Z",
+  "minutes": 8.61,
+  "frames": 6437,
+  "experiment_frames": 3496,
+  "background_frames": 2941,
+  "background_fps": 5.69,
+  "background_sent_unicast": 1126,
+  "sent_by_host": 2927,
+  "delete_to_ping_ms_median": 0.196,
+  "delete_to_ping_ms_max": 0.316,
+  "signal": [
+   74,
+   96.0,
+   100
+  ],
+  "signal_unit": "%",
+  "tx_rate": [
+   72.2,
+   72.2
+  ],
+  "channel": "channel 10"
+ },
+ "S3": {
+  "label": "W3",
+  "start_utc": "2026-12-07T20:57:24.6655655Z",
+  "minutes": 8.6,
+  "frames": 9567,
+  "experiment_frames": 3498,
+  "background_frames": 6069,
+  "background_fps": 11.76,
+  "background_sent_unicast": 2915,
+  "sent_by_host": 4718,
+  "delete_to_ping_ms_median": 0.197,
+  "delete_to_ping_ms_max": 4.041,
+  "signal": [
+   80,
+   80.0,
+   80
+  ],
+  "signal_unit": "%",
+  "tx_rate": [
+   72.2,
+   72.2
+  ],
+  "channel": "channel 10"
+ },
+ "S11": {
+  "label": "U1",
+  "start_utc": "2026-12-08T14:06:40.8792794Z",
+  "minutes": 8.43,
+  "frames": 4266,
+  "experiment_frames": 3498,
+  "background_frames": 768,
+  "background_fps": 1.52,
+  "background_sent_unicast": 37,
+  "sent_by_host": 1848,
+  "delete_to_ping_ms_median": 11.002,
+  "delete_to_ping_ms_max": 11.408,
+  "signal": [
+   -47,
+   -41.0,
+   -37
+  ],
+  "signal_unit": "dBm",
+  "tx_rate": [
+   72.2,
+   72.2
+  ],
+  "channel": "2.442 GHz"
+ },
+ "S12": {
+  "label": "U2",
+  "start_utc": "2026-12-08T14:25:12.6026932Z",
+  "minutes": 8.43,
+  "frames": 4140,
+  "experiment_frames": 3498,
+  "background_frames": 642,
+  "background_fps": 1.27,
+  "background_sent_unicast": 27,
+  "sent_by_host": 1813,
+  "delete_to_ping_ms_median": 11.005,
+  "delete_to_ping_ms_max": 11.646,
+  "signal": [
+   -44,
+   -43.0,
+   -37
+  ],
+  "signal_unit": "dBm",
+  "tx_rate": [
+   1.0,
+   72.2
+  ],
+  "channel": "2.442 GHz"
+ },
+ "S13": {
+  "label": "U3",
+  "start_utc": "2026-12-08T14:43:44.6287296Z",
+  "minutes": 8.51,
+  "frames": 4146,
+  "experiment_frames": 3498,
+  "background_frames": 648,
+  "background_fps": 1.27,
+  "background_sent_unicast": 13,
+  "sent_by_host": 1818,
+  "delete_to_ping_ms_median": 10.993,
+  "delete_to_ping_ms_max": 11.55,
+  "signal": [
+   -48,
+   -42.0,
+   -39
+  ],
+  "signal_unit": "dBm",
+  "tx_rate": [
+   65.0,
+   72.2
+  ],
+  "channel": "2.442 GHz"
+ }
+}

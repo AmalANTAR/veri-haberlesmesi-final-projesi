@@ -1,0 +1,44 @@
+2026-12-07T22:13:38  session 1 main: 350 pairs, capture 705 s
+2026-12-07T22:14:57    session 1: pair 50/350
+2026-12-07T22:16:10    session 1: pair 100/350
+2026-12-07T22:17:24    session 1: pair 150/350
+2026-12-07T22:18:38    session 1: pair 200/350
+2026-12-07T22:19:52    session 1: pair 250/350
+2026-12-07T22:21:06    session 1: pair 300/350
+2026-12-07T22:22:22    session 1: pair 350/350
+2026-12-07T22:22:22  session 1 main finished, waiting for the capture to close
+2026-12-07T22:24:15  session 4 main: 350 pairs, capture 705 s
+2026-12-07T22:25:24  session 1 done
+2026-12-07T22:25:24  next session in 40 min
+2026-12-07T22:25:33    session 4: pair 50/350
+2026-12-07T22:26:49    session 4: pair 100/350
+2026-12-07T22:28:03    session 4: pair 150/350
+2026-12-07T22:29:17    session 4: pair 200/350
+2026-12-07T22:30:30    session 4: pair 250/350
+2026-12-07T22:31:44    session 4: pair 300/350
+2026-12-07T22:32:57    session 4: pair 350/350
+2026-12-07T22:32:57  session 4 main finished, waiting for the capture to close
+2026-12-07T22:36:00  session 4 done
+2026-12-07T22:36:00  ALL DONE
+2026-12-07T23:05:29  session 2 main: 350 pairs, capture 705 s
+2026-12-07T23:06:47    session 2: pair 50/350
+2026-12-07T23:08:00    session 2: pair 100/350
+2026-12-07T23:09:14    session 2: pair 150/350
+2026-12-07T23:10:28    session 2: pair 200/350
+2026-12-07T23:11:41    session 2: pair 250/350
+2026-12-07T23:12:56    session 2: pair 300/350
+2026-12-07T23:14:10    session 2: pair 350/350
+2026-12-07T23:14:10  session 2 main finished, waiting for the capture to close
+2026-12-07T23:17:14  session 2 done
+2026-12-07T23:17:15  next session in 40 min
+2026-12-07T23:57:20  session 3 main: 350 pairs, capture 705 s
+2026-12-07T23:58:37    session 3: pair 50/350
+2026-12-07T23:59:51    session 3: pair 100/350
+2026-12-08T00:01:05    session 3: pair 150/350
+2026-12-08T00:02:18    session 3: pair 200/350
+2026-12-08T00:03:33    session 3: pair 250/350
+2026-12-08T00:04:46    session 3: pair 300/350
+2026-12-08T00:05:59    session 3: pair 350/350
+2026-12-08T00:05:59  session 3 main finished, waiting for the capture to close
+2026-12-08T00:09:05  session 3 done
+2026-12-08T00:09:05  ALL DONE

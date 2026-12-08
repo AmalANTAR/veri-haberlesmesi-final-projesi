@@ -1,0 +1,21 @@
+{
+ "Windows 11": {
+  "burst": {
+   "5": 99,
+   "none": 1
+  },
+  "pingudp": {
+   "- + udp / ping TimedOut": 100
+  },
+  "skipped": {}
+ },
+ "Ubuntu 24.04": {
+  "burst": {
+   "1,2,3,4,5": 100
+  },
+  "pingudp": {
+   "echo + udp / ping Success": 100
+  },
+  "skipped": {}
+ }
+}
